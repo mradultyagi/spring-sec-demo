@@ -57,7 +57,7 @@ public class SecurityConfig {
                 .csrf(csrf -> csrf.disable())
 
                 .authorizeHttpRequests(request -> request
-                        .requestMatchers("/register", "/login", "/h2-console/**","hello").permitAll()
+                        .requestMatchers("/register", "/login", "/h2-console/**").permitAll()
                         .anyRequest().authenticated()
                 )
 
